@@ -8,46 +8,33 @@ export default {
   theme: {
     extend: {
       colors: {
-        espresso: {
-          bg: '#1B1714',
-          alt: '#211B17',
-          footer: '#15120F',
-          card: '#30251F',
-          elevated: '#40332A',
-          border: 'rgba(243, 235, 221, 0.12)',
-        },
         cream: {
-          DEFAULT: '#F3EBDD',
-          soft: '#FAF5EC',
-          secondary: '#C8BBA9',
-          muted: '#A39584',
+          DEFAULT: '#F5F0E8',
+          surface: '#FAF6EE',
+          beige: '#E9DFD0',
+          border: '#D8CBB9',
         },
-        caramel: {
-          DEFAULT: '#C49A6C',
-          hover: '#D4AD83',
-          deep: '#8F6339',
+        espresso: {
+          DEFAULT: '#2B211B',
+          muted: '#76685C',
+          coffee: '#8B6246',
+          'coffee-hover': '#734F37',
+          bg: '#1B1714',
+          alt: '#231C18',
+          card: '#2B221D',
+          elevated: '#392D26',
         },
       },
       fontFamily: {
-        sans: ['Inter', 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
-        heading: ['Poppins', 'Inter', 'system-ui', 'sans-serif'],
-        mono: ['JetBrains Mono', 'ui-monospace', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', 'monospace'],
+        serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+        sans: ['"Plus Jakarta Sans"', 'Inter', 'system-ui', '-apple-system', 'sans-serif'],
+        heading: ['"Plus Jakarta Sans"', 'Inter', 'system-ui', 'sans-serif'],
+        mono: ['"JetBrains Mono"', 'ui-monospace', 'SFMono-Regular', 'monospace'],
       },
       boxShadow: {
-        'warm-sm': '0 4px 14px -4px rgba(10, 7, 5, 0.45)',
-        'warm': '0 10px 30px -10px rgba(10, 7, 5, 0.6)',
-        'warm-lg': '0 18px 40px -12px rgba(10, 7, 5, 0.72)',
-        'card-dark': '0 10px 30px -10px rgba(10, 7, 5, 0.55), 0 0 0 1px rgba(243, 235, 221, 0.12)',
-        'card-light': '0 10px 30px -10px rgba(48, 37, 31, 0.08), 0 0 0 1px rgba(48, 37, 31, 0.1)',
-      },
-      animation: {
-        'float': 'float 6s ease-in-out infinite',
-      },
-      keyframes: {
-        float: {
-          '0%, 100%': { transform: 'translateY(0px)' },
-          '50%': { transform: 'translateY(-10px)' },
-        },
+        'editorial-sm': '0 2px 10px -2px rgba(43, 33, 27, 0.06)',
+        'editorial': '0 10px 30px -12px rgba(43, 33, 27, 0.10)',
+        'editorial-lg': '0 20px 44px -16px rgba(43, 33, 27, 0.14)',
       },
     },
   },

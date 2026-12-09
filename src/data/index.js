@@ -1,207 +1,222 @@
 export const personalInfo = {
-  name: "Madhavan K M",
+  name: "MADHAVAN K M",
+  displayName: "MADHAVAN K M",
+  monogram: "MKM.",
+  eyebrow: "AI × SOFTWARE ENGINEERING",
+  title: "Aspiring Software Engineer & AI/ML Developer",
   headline: "Aspiring Software Engineer & AI/ML Developer",
-  title: "AI/ML & Full-Stack Developer",
-  role: "B.Tech in Artificial Intelligence & Data Science",
+  tagline: "Building intelligent applications. Solving real-world problems.",
   location: "Chennai, Tamil Nadu, India",
   phone: "7358618233",
   email: "madhavankm2006@gmail.com",
   linkedin: "https://linkedin.com/in/madhavankm366",
   github: "https://github.com/madhavan-366",
   instagram: "https://www.instagram.com/_.__maddyyy_.__/",
-  availability: "Open to Internships & Entry-Level Roles",
-  summary: "Detail-oriented B.Tech AI & Data Science student at Rajalakshmi Institute of Technology (8.4 CGPA). Experienced in building end-to-end applied AI applications, predictive analytics workflows, and full-stack web apps with React, Node.js, FastAPI, and Python.",
-  bio: "Motivated and detail-oriented B.Tech student specializing in Artificial Intelligence and Data Science, passionate about solving real-world problems through AI, Machine Learning, and Data Analytics. Interested in building intelligent applications, data-driven solutions, and modern full-stack systems.",
-  goal: "Become an AI/ML Engineer and Software Developer while continuously mastering emerging technologies and scalable architectures.",
-  stats: [
-    { label: "Academic CGPA", value: "8.4", detail: "Rajalakshmi Institute of Tech" },
-    { label: "Featured Projects", value: "3", detail: "Full-Stack & Applied AI" },
-    { label: "Industry Internship", value: "1", detail: "Elevate Labs · Best Performer" },
-    { label: "Certifications", value: "6", detail: "NPTEL, Forage, Simplilearn, Springpod" },
-  ],
-  typingStrings: [
-    "AI/ML & Full-Stack Developer",
-    "Building Explainable Computer Vision Apps",
-    "Developing AI Agents with LangGraph & Gemini",
-    "Designing Predictive Analytics & RFM Models",
-    "Building Full-Stack React & Node Applications",
-  ]
+  availability: "Available for Internships & Full-Time Roles",
+  intro:
+    "I'm a final-year AI & Data Science student passionate about building intelligent applications, developing practical software solutions, and turning complex ideas into real-world products.",
 };
+
+export const currentlyExploring = [
+  {
+    index: "01",
+    topic: "AI Agents",
+    detail: "Stateful multi-step reasoning, tool orchestration & RAG",
+  },
+  {
+    index: "02",
+    topic: "Full-Stack Development",
+    detail: "React interfaces paired with FastAPI & Node.js services",
+  },
+  {
+    index: "03",
+    topic: "Machine Learning",
+    detail: "Predictive modeling, computer vision & explainable AI",
+  },
+  {
+    index: "04",
+    topic: "Problem Solving",
+    detail: "Data structures, algorithms & clean system architecture",
+  },
+];
 
 export const education = [
   {
     id: 1,
-    degree: "B.Tech in Artificial Intelligence and Data Science",
+    degree: "B.Tech – Artificial Intelligence and Data Science",
     institution: "Rajalakshmi Institute of Technology",
     location: "Chennai, India",
-    period: "2023 – 2027",
+    period: "2023–2027",
     score: "8.4",
     scoreLabel: "CGPA",
-    status: "Currently Pursuing (2023 – 2027)",
+    status: "Final Year · Currently Pursuing",
     coursework: [
       "Machine Learning & Deep Learning",
       "Data Structures & Algorithms",
       "Database Management Systems",
-      "Object-Oriented Programming",
       "Statistics & Data Analytics",
-      "Full-Stack Web Development"
+      "Full-Stack Web Development",
     ],
-    highlights: "Consistent academic performance with practical focus on machine learning, data analytics, and software engineering."
   },
   {
     id: 2,
     degree: "Higher Secondary Certificate (HSC — Class XII)",
     institution: "Brotherhood Matric Hr Sec School",
     location: "Chennai, India",
-    period: "2022 – 2023",
+    period: "2022–2023",
     score: "90.3%",
     scoreLabel: "Percentage",
     status: "Completed",
-    coursework: [
-      "Mathematics",
-      "Physics",
-      "Chemistry",
-      "Computer Science"
-    ],
-    highlights: "Completed Higher Secondary Education with 90.3%, building a strong foundation in mathematics and computer science."
-  }
+    coursework: ["Mathematics", "Physics", "Chemistry", "Computer Science"],
+  },
 ];
 
 export const skillCategories = [
   {
+    id: "programming",
+    index: "01",
+    title: "Programming",
+    subtitle: "Core languages for data pipelines, algorithms, and web logic",
+    skills: ["Python", "JavaScript", "SQL"],
+  },
+  {
+    id: "frontend",
+    index: "02",
+    title: "Frontend",
+    subtitle: "Component-driven interfaces with responsive typography",
+    skills: ["React", "HTML", "CSS", "Tailwind CSS"],
+  },
+  {
+    id: "backend",
+    index: "03",
+    title: "Backend",
+    subtitle: "Scalable services, ML model serving, and API design",
+    skills: ["Node.js", "Express.js", "Flask", "FastAPI", "REST APIs"],
+  },
+  {
     id: "aiml",
+    index: "04",
     title: "AI & Machine Learning",
-    subtitle: "Predictive modeling, deep learning, and LLM agent workflows",
+    subtitle: "Predictive modeling, neural networks, and agentic workflows",
     skills: [
-      { name: "Machine Learning", level: "Core" },
-      { name: "Deep Learning", level: "Core" },
-      { name: "Computer Vision (Xception CNN)", level: "Core" },
-      { name: "NLP", level: "Core" },
-      { name: "LangGraph & Gemini API", level: "Core" },
-      { name: "Scikit-Learn", level: "Core" },
-      { name: "TensorFlow", level: "Familiar" }
-    ]
+      "Machine Learning",
+      "Deep Learning",
+      "NLP",
+      "RAG",
+      "PyTorch",
+      "TensorFlow",
+    ],
   },
   {
-    id: "engineering",
-    title: "Full-Stack & Backend Engineering",
-    subtitle: "Modern client-server architectures and web application frameworks",
-    skills: [
-      { name: "Python", level: "Proficient" },
-      { name: "JavaScript (ES6+)", level: "Proficient" },
-      { name: "React.js", level: "Core" },
-      { name: "Node.js", level: "Core" },
-      { name: "Express.js", level: "Core" },
-      { name: "FastAPI", level: "Core" },
-      { name: "Flask", level: "Core" },
-      { name: "Tailwind CSS", level: "Core" }
-    ]
+    id: "tools",
+    index: "05",
+    title: "Database & Tools",
+    subtitle: "Data persistence, cloud platforms, and version control",
+    skills: ["MySQL", "MongoDB", "Firebase", "Supabase", "Git", "GitHub"],
   },
-  {
-    id: "database",
-    title: "Data Science, BI & Databases",
-    subtitle: "Data analysis, business intelligence reporting, and database systems",
-    skills: [
-      { name: "Pandas & NumPy", level: "Core" },
-      { name: "Matplotlib & Seaborn", level: "Core" },
-      { name: "SQL (MySQL)", level: "Core" },
-      { name: "MongoDB Atlas", level: "Core" },
-      { name: "Power BI", level: "Core" },
-      { name: "Excel", level: "Core" },
-      { name: "RFM Analysis", level: "Core" }
-    ]
-  },
-  {
-    id: "analytics_tools",
-    title: "Tools & Cloud Deployment",
-    subtitle: "Version control, interactive apps, and hosting platforms",
-    skills: [
-      { name: "Git & GitHub", level: "Core" },
-      { name: "Streamlit", level: "Core" },
-      { name: "Vercel", level: "Core" },
-      { name: "Render", level: "Core" }
-    ]
-  }
-];
-
-export const allSkillsList = [
-  "Python", "JavaScript", "SQL (MySQL)", "React.js", "Node.js", "Express.js",
-  "FastAPI", "Flask", "Tailwind CSS", "Machine Learning", "Deep Learning",
-  "Computer Vision", "NLP", "LangGraph", "Gemini API", "Scikit-Learn",
-  "TensorFlow", "Pandas", "NumPy", "Matplotlib", "Seaborn", "Power BI",
-  "Excel", "MongoDB Atlas", "Streamlit", "Git & GitHub", "Vercel", "Render"
 ];
 
 export const projects = [
   {
     id: 1,
+    index: "01",
     slug: "deepfake-detector",
-    title: "Deepfake Detector",
-    subtitle: "Explainable Deepfake Detection System",
-    category: "AI & Computer Vision",
-    tagline: "AI-powered image authenticity verification with plain-language explanations",
-    description: "Built a full-stack deepfake image detection web application using React, Node.js, and Python. Integrated a custom Xception CNN model that analyzes photos to highlight specific signs of manipulation, paired with an AI chatbot that explains technical details in simple language.",
-    problem: "As synthetic media proliferates, non-technical users need accessible tools to check image authenticity without relying on opaque predictions.",
-    solution: "Integrated an Xception-based deep learning model with visual region highlighting and an AI explanation chatbot that translates model outputs into clear summaries.",
-    tech: ["React.js", "Node.js", "Python", "Xception CNN", "AI Chatbot", "Tailwind CSS"],
+    title: "Deepfake Detector – AI Media Integrity",
+    category: "Computer Vision & Explainable AI",
+    tagline:
+      "AI-powered media authenticity detection platform with visual explainability",
+    description:
+      "An end-to-end media authenticity platform that detects manipulated facial imagery using Xception and MTCNN face extraction, paired with Grad-CAM and LIME explainability overlays so predictions are transparent and interpretable.",
+    problem:
+      "As synthetic media proliferates, non-technical users need accessible tools to verify image authenticity without relying on opaque black-box predictions.",
+    solution:
+      "Combined MTCNN face localization with an Xception CNN classifier, surfacing Grad-CAM heatmaps and LIME explanations across a React, Express, and Flask architecture.",
+    highlights: [
+      "Deepfake detection",
+      "Xception architecture",
+      "MTCNN face detection",
+      "Grad-CAM and LIME explainability",
+      "React, Express, Flask",
+    ],
+    tech: [
+      "React",
+      "Express.js",
+      "Flask",
+      "Xception",
+      "MTCNN",
+      "Grad-CAM",
+      "LIME",
+    ],
+    architecture:
+      "React Interface → Express API Gateway → Flask Inference Service (MTCNN + Xception) → Grad-CAM & LIME Explainability",
     liveDemo: "https://madhavan-366.github.io/deepfake-detector-app/",
     github: "https://github.com/madhavan-366",
-    features: [
-      "Custom Xception CNN model for deepfake image detection",
-      "Visual heatmap highlighting potentially manipulated regions",
-      "AI chatbot explaining technical findings in plain language",
-      "Full-stack React, Node.js, and Python architecture"
-    ],
-    architecture: "React Frontend → Node.js Backend → Python Model Service (Xception CNN) → AI Explanation Chatbot",
-    color: "from-[#C49A6C] to-[#8F6339]",
-    badge: "AI / Computer Vision"
+    previewType: "deepfake",
   },
   {
     id: 2,
-    slug: "ltv-predictor",
-    title: "LTV Predictor",
-    subtitle: "Customer Lifetime Value Prediction App",
-    category: "Machine Learning & Analytics",
-    tagline: "Predictive customer scoring and RFM segmentation dashboard",
-    description: "Built an interactive customer lifetime value prediction application using Python and Streamlit that forecasts CLV from raw transactional data. Integrated automated RFM (Recency, Frequency, Monetary) analysis and multi-currency adjustments to organize customers into actionable High, Mid, and Low tiers.",
-    problem: "Businesses struggle to identify their most valuable customer segments and allocate marketing budgets effectively from raw transaction logs.",
-    solution: "Automated RFM feature engineering and multi-currency normalization in Python, feeding an ML scoring model surfaced through an interactive Streamlit dashboard.",
-    tech: ["Python", "Streamlit", "Machine Learning", "RFM Analysis", "Pandas", "NumPy", "Data Analytics"],
-    liveDemo: "https://customer-ltv-prediction-app.vercel.app/",
-    github: "https://github.com/madhavan-366",
-    features: [
-      "Automated RFM (Recency, Frequency, Monetary) analysis",
-      "Multi-currency adjustments for transactional datasets",
-      "Interactive Streamlit dashboard with High, Mid, and Low segments",
-      "ML model predicting customer lifetime value from raw transaction data"
+    index: "02",
+    slug: "travel-planner-agent",
+    title: "Travel Planner Agent",
+    category: "Agentic AI & RAG Systems",
+    tagline:
+      "Multi-step agentic AI travel planning application backed by retrieval",
+    description:
+      "An agentic AI travel planning application built with LangGraph, Retrieval-Augmented Generation (RAG), ChromaDB, and Gemini. Orchestrates stateful itinerary reasoning across React, Express, and FastAPI services.",
+    problem:
+      "Coordinating destinations, schedules, budgets, and transport constraints across disconnected tools is fragmented and time-consuming.",
+    solution:
+      "Engineered a stateful LangGraph workflow backed by ChromaDB vector retrieval and Gemini reasoning, exposed through Express and FastAPI services to a React UI.",
+    highlights: [
+      "LangGraph",
+      "RAG",
+      "ChromaDB",
+      "Gemini",
+      "React, Express and FastAPI",
     ],
-    architecture: "Raw Transaction Data → Automated RFM & Currency Processing → ML Scoring Model → Interactive Streamlit Dashboard",
-    color: "from-[#D4AD83] to-[#C49A6C]",
-    badge: "Data Science / ML"
+    tech: [
+      "LangGraph",
+      "RAG",
+      "ChromaDB",
+      "Gemini",
+      "React",
+      "Express.js",
+      "FastAPI",
+    ],
+    architecture:
+      "React Client → Express & FastAPI Backends → LangGraph Stateful Agent (Gemini + ChromaDB RAG)",
+    liveDemo: "https://travel-planner-agent-seven.vercel.app/",
+    github: "https://github.com/madhavan-366",
+    previewType: "travel",
   },
   {
     id: 3,
-    slug: "go-plan",
-    title: "Go Plan",
-    subtitle: "AI Travel Planner Agent",
-    category: "Generative AI & LLMs",
-    tagline: "Multi-modal travel itinerary planning with LangGraph and Gemini",
-    description: "Developed an AI-powered travel planning platform using LangGraph and the Gemini API. Generates personalized itineraries tailored to user preferences, budget, and travel style across flights, trains, and road options, and stores itineraries in MongoDB Atlas.",
-    problem: "Coordinating travel options, budgets, and daily schedules across multiple tools is fragmented and time-consuming.",
-    solution: "Built a stateful LangGraph agent workflow backed by Express and FastAPI services that generates structured multi-modal itineraries and persists them in MongoDB Atlas.",
-    tech: ["React.js", "Node.js", "Express.js", "MongoDB Atlas", "Python", "FastAPI", "LangGraph", "Gemini API"],
-    liveDemo: "https://travel-planner-agent-seven.vercel.app/",
-    github: "https://github.com/madhavan-366",
-    features: [
-      "LangGraph-powered AI agent with multi-step reasoning",
-      "Gemini API integration for natural language itinerary generation",
-      "Multi-modal transport support: flights, trains, and road trips",
-      "MongoDB Atlas integration for persistent itinerary storage"
+    index: "03",
+    slug: "customer-ltv-prediction",
+    title: "Customer LTV Prediction",
+    category: "Machine Learning & Analytics",
+    tagline:
+      "End-to-end machine learning platform for customer lifetime value intelligence",
+    description:
+      "A machine learning application for customer lifetime value prediction powered by XGBoost, FastAPI, and React. Delivers automated scoring, segment intelligence, and actionable prediction insights from customer transaction metrics.",
+    problem:
+      "Businesses struggle to forecast future customer revenue and prioritize retention efforts across diverse transactional cohorts.",
+    solution:
+      "Trained an XGBoost regression and segmentation pipeline served through a FastAPI prediction API and an interactive React analytics dashboard.",
+    highlights: [
+      "XGBoost",
+      "FastAPI",
+      "React",
+      "Machine Learning",
+      "Model intelligence and prediction insights",
     ],
-    architecture: "React Web App → Express & FastAPI Backends → LangGraph Agent (Gemini API) → MongoDB Atlas",
-    color: "from-[#C49A6C] to-[#40332A]",
-    badge: "Generative AI / LLM"
-  }
+    tech: ["XGBoost", "FastAPI", "React", "Machine Learning", "Python"],
+    architecture:
+      "React Analytics UI → FastAPI Inference Endpoint → XGBoost Scoring Model → Prediction Insights",
+    liveDemo: "https://customer-ltv-prediction-app.vercel.app/",
+    github: "https://github.com/madhavan-366",
+    previewType: "ltv",
+  },
 ];
 
 export const experience = [
@@ -209,17 +224,28 @@ export const experience = [
     id: 1,
     role: "Data Analyst Intern",
     company: "Elevate Labs",
-    period: "22 Sep 2025 – 08 Nov 2025",
-    type: "Remote Internship · Best Performer",
-    summary: "Completed a Data Analyst Internship at Elevate Labs (recognized as Best Performer), contributing to real-world data projects using Python, SQL, and Power BI.",
+    period: "September 2025 – November 2025",
+    dateRange: "22 Sep 2025 – 08 Nov 2025",
+    location: "Remote",
+    recognition: "Best Performer",
+    summary:
+      "Completed a Data Analyst Internship at Elevate Labs (recognized as Best Performer), contributing to real-world data projects using Python, SQL, and Power BI.",
     contributions: [
       "Applied Python and SQL for end-to-end data cleaning, preprocessing, and exploratory analysis.",
       "Designed and published dynamic, interactive dashboards in Power BI to visualize key metrics.",
-      "Extracted actionable insights from structured datasets to support analytical reporting and organizational strategy."
+      "Extracted actionable insights from structured datasets to support analytical reporting and organizational strategy.",
     ],
-    skills: ["Python", "SQL", "Power BI", "Data Cleaning", "Data Analysis", "Dashboard Development", "Business Insights"],
-    certFile: "/internship/internship-certificate.pdf"
-  }
+    skills: [
+      "Python",
+      "SQL",
+      "Power BI",
+      "Data Cleaning",
+      "Data Analysis",
+      "Dashboard Development",
+      "Business Insights",
+    ],
+    certFile: "/internship/internship-certificate.pdf",
+  },
 ];
 
 export const certificates = [
@@ -229,8 +255,9 @@ export const certificates = [
     issuer: "Simplilearn SkillUP",
     category: "AI & Machine Learning",
     date: "Aug 2024",
-    skillsCovered: "Foundational artificial intelligence concepts, machine learning basics, and core AI workflows.",
-    file: "intro-ai-simplilearn.pdf"
+    skillsCovered:
+      "Foundational artificial intelligence concepts, machine learning basics, and core AI workflows.",
+    file: "intro-ai-simplilearn.pdf",
   },
   {
     id: 2,
@@ -238,8 +265,9 @@ export const certificates = [
     issuer: "Tata · Forage",
     category: "Business Intelligence",
     date: "Oct 2025",
-    skillsCovered: "Framing business scenarios, choosing and creating effective visuals, and communicating analytical insights.",
-    file: "tata-data-viz-forage.pdf"
+    skillsCovered:
+      "Framing business scenarios, choosing and creating effective visuals, and communicating analytical insights.",
+    file: "tata-data-viz-forage.pdf",
   },
   {
     id: 3,
@@ -247,8 +275,9 @@ export const certificates = [
     issuer: "Deloitte · Forage",
     category: "Data Analytics",
     date: "Oct 2025",
-    skillsCovered: "Practical tasks in data analysis and forensic technology examination.",
-    file: "deloitte-analytics-forage.pdf"
+    skillsCovered:
+      "Practical tasks in data analysis and forensic technology examination.",
+    file: "deloitte-analytics-forage.pdf",
   },
   {
     id: 4,
@@ -256,8 +285,9 @@ export const certificates = [
     issuer: "Springpod · Amazon",
     category: "Analytics & Storytelling",
     date: "Oct 2025",
-    skillsCovered: "Data analysis and storytelling in partnership with Amazon (Springpod career experience).",
-    file: "digital-skills-springpod.pdf"
+    skillsCovered:
+      "Data analysis and storytelling in partnership with Amazon (Springpod career experience).",
+    file: "digital-skills-springpod.pdf",
   },
   {
     id: 5,
@@ -265,8 +295,9 @@ export const certificates = [
     issuer: "NPTEL · IIT Kharagpur",
     category: "Elite · 86%",
     date: "Jul–Oct 2025",
-    skillsCovered: "12-week NPTEL Elite certification covering structured research methodology and study design (Score: 86%).",
-    file: "research-method-nptel.pdf"
+    skillsCovered:
+      "12-week NPTEL Elite certification covering structured research methodology and study design (Score: 86%).",
+    file: "research-method-nptel.pdf",
   },
   {
     id: 6,
@@ -274,9 +305,10 @@ export const certificates = [
     issuer: "NPTEL · IIT Kharagpur",
     category: "Elite · 67%",
     date: "Jan–Apr 2026",
-    skillsCovered: "12-week NPTEL Elite certification covering entrepreneurship fundamentals and venture planning (Score: 67%).",
-    file: "entrepreneurship-nptel.pdf"
-  }
+    skillsCovered:
+      "12-week NPTEL Elite certification covering entrepreneurship fundamentals and venture planning (Score: 67%).",
+    file: "entrepreneurship-nptel.pdf",
+  },
 ];
 
 export const events = [
@@ -286,8 +318,9 @@ export const events = [
     organizer: "Google Cloud · Hack2skill",
     badge: "Certificate of Participation",
     date: "2025",
-    description: "Submitted an innovative Agentic AI idea for Google Cloud Agentic AI Day, powered by Hack2skill.",
-    file: "ai-agentic-hackathon.pdf"
+    description:
+      "Submitted an innovative Agentic AI idea for Google Cloud Agentic AI Day, powered by Hack2skill.",
+    file: "ai-agentic-hackathon.pdf",
   },
   {
     id: 2,
@@ -295,8 +328,9 @@ export const events = [
     organizer: "Google Developer Student Clubs",
     badge: "Participation",
     date: null,
-    description: "Participated in the Solution Challenge, collaborating on technology-driven problem solving.",
-    file: null
+    description:
+      "Participated in the Solution Challenge, collaborating on technology-driven problem solving.",
+    file: null,
   },
   {
     id: 3,
@@ -304,9 +338,10 @@ export const events = [
     organizer: "Myntra · Unstop",
     badge: "Certificate of Participation",
     date: null,
-    description: "Participated in the Trend. Set. Go. Challenge hosted by Myntra on Unstop.",
-    file: "trend-set-go-unstop.pdf"
-  }
+    description:
+      "Participated in the Trend. Set. Go. Challenge hosted by Myntra on Unstop.",
+    file: "trend-set-go-unstop.pdf",
+  },
 ];
 
 export const navLinks = [
@@ -315,7 +350,5 @@ export const navLinks = [
   { id: "skills", label: "Skills" },
   { id: "projects", label: "Projects" },
   { id: "experience", label: "Experience" },
-  { id: "academics", label: "Academics" },
-  { id: "credentials", label: "Credentials" },
-  { id: "contact", label: "Contact" }
+  { id: "contact", label: "Contact" },
 ];

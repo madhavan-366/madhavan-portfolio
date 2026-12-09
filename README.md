@@ -12,7 +12,7 @@ A modern, responsive developer portfolio built for **Madhavan K M** to present a
 
 ## About the Project
 
-This portfolio serves as a centralized, recruiter-ready showcase for **Madhavan K M**, a B.Tech undergraduate specializing in **Artificial Intelligence and Data Science** at Rajalakshmi Institute of Technology, Chennai (**8.4 CGPA**).
+This portfolio serves as a centralized, recruiter-ready showcase for **Madhavan K M**, a B.Tech undergraduate specializing in **Artificial Intelligence and Data Science** at Rajalakshmi Institute of Technology, Chennai .
 
 Designed around a warm **Espresso Brown and Cream** aesthetic with both dark and light themes, the site highlights hands-on technical skills, end-to-end projects, industry internship contributions, academic history, and downloadable PDF credentials in a fast, single-page React application.
 

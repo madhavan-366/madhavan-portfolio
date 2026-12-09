@@ -1,34 +1,29 @@
 import { useState, useEffect } from 'react';
 
 export function useTheme() {
-  const [isDark, setIsDark] = useState(true);
+  const [isDark, setIsDark] = useState(() => {
+    if (typeof window === 'undefined') return false;
+    return localStorage.getItem('theme') === 'dark';
+  });
 
   useEffect(() => {
-    const saved = localStorage.getItem('theme');
-    const dark = saved !== 'light'; // default to dark
-    setIsDark(dark);
-    applyTheme(dark);
-  }, []);
-
-  const applyTheme = (dark) => {
     const html = document.documentElement;
     const body = document.body;
-    if (dark) {
+    if (isDark) {
       html.classList.add('dark');
-      html.classList.remove('light');
-      body.classList.remove('light');
+      body.classList.add('dark');
     } else {
       html.classList.remove('dark');
-      html.classList.add('light');
-      body.classList.add('light');
+      body.classList.remove('dark');
     }
-  };
+  }, [isDark]);
 
   const toggleTheme = () => {
-    const next = !isDark;
-    setIsDark(next);
-    applyTheme(next);
-    localStorage.setItem('theme', next ? 'dark' : 'light');
+    setIsDark((prev) => {
+      const next = !prev;
+      localStorage.setItem('theme', next ? 'dark' : 'light');
+      return next;
+    });
   };
 
   return { isDark, toggleTheme };

@@ -1,9 +1,9 @@
 import { useState } from 'react';
 import { motion } from 'framer-motion';
-import { FiLinkedin, FiGithub, FiCopy, FiCheck } from 'react-icons/fi';
+import { FiMail, FiLinkedin, FiGithub, FiCopy, FiCheck, FiArrowUpRight } from 'react-icons/fi';
 import { personalInfo } from '../../data';
 import SectionHeader from '../ui/SectionHeader';
-import { staggerContainer, staggerItem, viewportConfig } from '../../utils/animations';
+import { fadeInUp, viewportConfig } from '../../utils/animations';
 
 export default function Contact() {
   const [copied, setCopied] = useState(false);
@@ -15,127 +15,144 @@ export default function Contact() {
   };
 
   return (
-    <section id="contact" className="section-wrapper relative section-alt">
+    <section
+      id="contact"
+      className="section-wrapper section-alt border-t border-[var(--border-subtle)]"
+    >
       <div className="section-container">
         <SectionHeader
+          index="05"
           eyebrow="Get In Touch"
-          title="Let's Connect"
-          subtitle="Interested in hiring, collaborating, or discussing potential opportunities? My inbox is always open."
+          title="LET'S BUILD SOMETHING"
+          serifAccent="Together."
+          subtitle="Open to AI/ML engineering roles, full-stack software internships, and meaningful technical collaborations."
         />
 
         <motion.div
-          variants={staggerContainer}
+          variants={fadeInUp}
           initial="hidden"
           whileInView="visible"
           viewport={viewportConfig}
-          className="grid md:grid-cols-2 gap-6 items-stretch max-w-4xl mx-auto"
+          className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch"
         >
-          {/* Left Column: Direct Email, Phone & Location */}
-          <div className="space-y-4">
-            {/* Quick Email Card with 1-Click Copy */}
-            <motion.div variants={staggerItem} className="card-surface rounded-2xl p-6 border border-[var(--border-subtle)]">
-              <div className="flex items-center justify-between gap-3 mb-2">
-                <span className="text-xs font-mono font-bold uppercase tracking-wider text-[var(--text-muted)]">
-                  Direct Email
-                </span>
+          {/* Left Primary Email Callout */}
+          <div className="min-w-0 lg:col-span-7 card-surface rounded-3xl p-6 sm:p-8 lg:p-10 flex flex-col justify-between gap-6">
+            <div className="space-y-3">
+              <span className="font-mono text-xs uppercase tracking-widest text-[var(--accent)] font-semibold">
+                Direct Inquiry
+              </span>
+              <h3 className="editorial-serif text-2xl sm:text-3xl font-semibold text-[var(--text-primary)] leading-snug">
+                Have a project, internship, or engineering role in mind? Reach out directly by email.
+              </h3>
+              <p className="text-sm text-[var(--text-secondary)]">
+                Based in {personalInfo.location}. Typically responds within 24 hours.
+              </p>
+            </div>
+
+            <div className="space-y-4 pt-4 border-t border-[var(--border-subtle)]">
+              <a
+                href={`mailto:${personalInfo.email}`}
+                className="block font-heading text-lg sm:text-2xl font-bold text-[var(--text-primary)] hover:text-[var(--accent)] transition-colors break-all"
+              >
+                {personalInfo.email}
+              </a>
+
+              <div className="flex flex-wrap items-center gap-3">
+                <a
+                  href={`mailto:${personalInfo.email}`}
+                  className="btn-primary text-xs sm:text-sm"
+                >
+                  <FiMail className="w-4 h-4" />
+                  <span>Send an Email</span>
+                </a>
+
                 <button
                   onClick={copyEmail}
-                  className="inline-flex items-center gap-1.5 text-xs font-semibold px-2.5 py-1 rounded-md bg-[var(--accent-tint)] text-[var(--accent)] border border-[var(--accent-border)] hover:bg-[var(--accent)] hover:text-[var(--accent-text-on)] transition-colors"
+                  className="btn-secondary text-xs sm:text-sm"
                   aria-label="Copy email address"
                 >
                   {copied ? (
                     <>
-                      <FiCheck className="w-3.5 h-3.5" />
-                      <span>Copied!</span>
+                      <FiCheck className="w-4 h-4 text-[var(--accent)]" />
+                      <span>Copied</span>
                     </>
                   ) : (
                     <>
-                      <FiCopy className="w-3.5 h-3.5" />
+                      <FiCopy className="w-4 h-4" />
                       <span>Copy Email</span>
                     </>
                   )}
                 </button>
               </div>
-
-              <a
-                href={`mailto:${personalInfo.email}`}
-                className="text-base sm:text-lg font-bold text-[var(--text-primary)] hover:text-[var(--accent)] transition-colors block truncate"
-              >
-                {personalInfo.email}
-              </a>
-              <p className="text-xs text-[var(--text-muted)] mt-1">
-                Typical response time: Within 24 hours
-              </p>
-            </motion.div>
-
-            {/* Phone & Location Grid */}
-            <div className="grid sm:grid-cols-2 gap-4">
-              <motion.div variants={staggerItem} className="card-surface rounded-2xl p-5 border border-[var(--border-subtle)]">
-                <span className="text-xs font-mono font-bold uppercase tracking-wider text-[var(--text-muted)] block mb-1">
-                  Phone
-                </span>
-                <a
-                  href={`tel:+91${personalInfo.phone}`}
-                  className="text-sm font-semibold text-[var(--text-primary)] hover:text-[var(--accent)] transition-colors"
-                >
-                  +91 {personalInfo.phone}
-                </a>
-              </motion.div>
-
-              <motion.div variants={staggerItem} className="card-surface rounded-2xl p-5 border border-[var(--border-subtle)]">
-                <span className="text-xs font-mono font-bold uppercase tracking-wider text-[var(--text-muted)] block mb-1">
-                  Location
-                </span>
-                <span className="text-sm font-semibold text-[var(--text-primary)] block">
-                  {personalInfo.location}
-                </span>
-              </motion.div>
             </div>
           </div>
 
-          {/* Right Column: Social Channels */}
-          <motion.div
-            variants={staggerItem}
-            className="card-surface rounded-2xl p-6 border border-[var(--border-subtle)] flex flex-col justify-between space-y-4"
-          >
-            <div className="space-y-3">
-              <span className="text-xs font-mono font-bold uppercase tracking-wider text-[var(--text-muted)] block">
-                Professional Profiles
-              </span>
-
-              <div className="flex flex-col gap-2.5">
-                <a
-                  href={personalInfo.linkedin}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center justify-between p-3.5 rounded-xl bg-[var(--bg-elevated)]/40 border border-[var(--border-subtle)] hover:bg-[var(--accent-tint)] hover:border-[var(--accent-border)] text-sm font-medium text-[var(--text-primary)] transition-colors"
-                >
-                  <span className="flex items-center gap-2.5">
-                    <FiLinkedin className="w-4 h-4 text-[var(--accent)]" />
-                    <span>LinkedIn / madhavankm366</span>
+          {/* Right Social Channels */}
+          <div className="min-w-0 lg:col-span-5 flex flex-col gap-4">
+            <a
+              href={personalInfo.linkedin}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="card-surface rounded-2xl p-6 flex items-center justify-between gap-4 group flex-1"
+            >
+              <div className="flex items-center gap-4 min-w-0">
+                <span className="p-3 rounded-xl bg-[var(--bg-alt)] border border-[var(--border-subtle)] text-[var(--accent)] shrink-0">
+                  <FiLinkedin className="w-5 h-5" />
+                </span>
+                <div className="min-w-0">
+                  <span className="block font-mono text-[11px] uppercase tracking-wider text-[var(--text-secondary)]">
+                    LinkedIn
                   </span>
-                  <span className="text-xs text-[var(--text-muted)]">Connect →</span>
-                </a>
-
-                <a
-                  href={personalInfo.github}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center justify-between p-3.5 rounded-xl bg-[var(--bg-elevated)]/40 border border-[var(--border-subtle)] hover:bg-[var(--accent-tint)] hover:border-[var(--accent-border)] text-sm font-medium text-[var(--text-primary)] transition-colors"
-                >
-                  <span className="flex items-center gap-2.5">
-                    <FiGithub className="w-4 h-4 text-[var(--accent)]" />
-                    <span>GitHub / madhavan-366</span>
+                  <span className="block text-base font-bold text-[var(--text-primary)] group-hover:text-[var(--accent)] transition-colors truncate">
+                    /in/madhavankm366
                   </span>
-                  <span className="text-xs text-[var(--text-muted)]">Repositories →</span>
-                </a>
+                </div>
               </div>
-            </div>
+              <FiArrowUpRight className="w-5 h-5 text-[var(--text-secondary)] group-hover:text-[var(--accent)] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all shrink-0" />
+            </a>
 
-            <p className="text-xs text-[var(--text-muted)] pt-3 border-t border-[var(--border-subtle)]">
-              Open to Software Engineering, AI/ML, and Data Analytics opportunities.
-            </p>
-          </motion.div>
+            <a
+              href={personalInfo.github}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="card-surface rounded-2xl p-6 flex items-center justify-between gap-4 group flex-1"
+            >
+              <div className="flex items-center gap-4 min-w-0">
+                <span className="p-3 rounded-xl bg-[var(--bg-alt)] border border-[var(--border-subtle)] text-[var(--accent)] shrink-0">
+                  <FiGithub className="w-5 h-5" />
+                </span>
+                <div className="min-w-0">
+                  <span className="block font-mono text-[11px] uppercase tracking-wider text-[var(--text-secondary)]">
+                    GitHub
+                  </span>
+                  <span className="block text-base font-bold text-[var(--text-primary)] group-hover:text-[var(--accent)] transition-colors truncate">
+                    /madhavan-366
+                  </span>
+                </div>
+              </div>
+              <FiArrowUpRight className="w-5 h-5 text-[var(--text-secondary)] group-hover:text-[var(--accent)] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all shrink-0" />
+            </a>
+
+            <a
+              href={`mailto:${personalInfo.email}`}
+              className="card-surface rounded-2xl p-6 flex items-center justify-between gap-4 group flex-1"
+            >
+              <div className="flex items-center gap-4 min-w-0">
+                <span className="p-3 rounded-xl bg-[var(--bg-alt)] border border-[var(--border-subtle)] text-[var(--accent)] shrink-0">
+                  <FiMail className="w-5 h-5" />
+                </span>
+                <div className="min-w-0">
+                  <span className="block font-mono text-[11px] uppercase tracking-wider text-[var(--text-secondary)]">
+                    Email
+                  </span>
+                  <span className="block text-base font-bold text-[var(--text-primary)] group-hover:text-[var(--accent)] transition-colors truncate">
+                    {personalInfo.email}
+                  </span>
+                </div>
+              </div>
+              <FiArrowUpRight className="w-5 h-5 text-[var(--text-secondary)] group-hover:text-[var(--accent)] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all shrink-0" />
+            </a>
+          </div>
         </motion.div>
       </div>
     </section>
