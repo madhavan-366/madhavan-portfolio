@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { HiSun, HiMoon, HiMenuAlt3, HiX } from 'react-icons/hi';
-import { FiDownload, FiExternalLink } from 'react-icons/fi';
+import { FiExternalLink } from 'react-icons/fi';
 import { navLinks, personalInfo } from '../../data';
 import { useActiveSection } from '../../hooks/useActiveSection';
 
@@ -106,17 +106,6 @@ export default function Navbar({ isDark, toggleTheme }) {
               {isDark ? <HiSun className="w-4 h-4 text-[var(--accent)]" /> : <HiMoon className="w-4 h-4 text-[var(--accent)]" />}
             </button>
 
-            {/* Resume Button */}
-            <a
-              href="/resume.pdf"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="hidden sm:inline-flex btn-primary py-2 px-4 text-xs tracking-wide"
-            >
-              <FiDownload className="w-3.5 h-3.5" />
-              <span>Resume</span>
-            </a>
-
             {/* Mobile Menu Toggle */}
             <button
               onClick={() => setMenuOpen(!menuOpen)}
@@ -159,35 +148,24 @@ export default function Navbar({ isDark, toggleTheme }) {
               })}
             </div>
 
-            <div className="mt-4 pt-4 border-t border-[var(--border-subtle)] flex flex-col gap-2">
+            <div className="mt-4 pt-4 border-t border-[var(--border-subtle)] flex justify-center gap-4 text-xs text-[var(--text-muted)]">
               <a
-                href="/resume.pdf"
+                href={personalInfo.github}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="btn-primary w-full justify-center py-2.5 text-xs font-semibold"
+                className="hover:text-[var(--accent)] transition-colors inline-flex items-center gap-1"
               >
-                <FiDownload className="w-4 h-4" />
-                View & Download Resume
+                GitHub <FiExternalLink className="w-3 h-3" />
               </a>
-              <div className="flex justify-center gap-4 pt-2 text-xs text-[var(--text-muted)]">
-                <a
-                  href={personalInfo.github}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="hover:text-[var(--accent)] transition-colors inline-flex items-center gap-1"
-                >
-                  GitHub <FiExternalLink className="w-3 h-3" />
-                </a>
-                <span>·</span>
-                <a
-                  href={personalInfo.linkedin}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="hover:text-[var(--accent)] transition-colors inline-flex items-center gap-1"
-                >
-                  LinkedIn <FiExternalLink className="w-3 h-3" />
-                </a>
-              </div>
+              <span>·</span>
+              <a
+                href={personalInfo.linkedin}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:text-[var(--accent)] transition-colors inline-flex items-center gap-1"
+              >
+                LinkedIn <FiExternalLink className="w-3 h-3" />
+              </a>
             </div>
           </motion.div>
         )}

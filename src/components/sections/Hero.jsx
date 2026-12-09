@@ -1,7 +1,6 @@
 import { motion } from 'framer-motion';
 import { TypeAnimation } from 'react-type-animation';
 import { FiGithub, FiLinkedin, FiMail, FiArrowDown, FiMapPin } from 'react-icons/fi';
-import { HiDownload } from 'react-icons/hi';
 import { personalInfo } from '../../data';
 import { staggerContainer, staggerItem, fadeInRight } from '../../utils/animations';
 
@@ -88,15 +87,6 @@ export default function Hero() {
                 <span>View Projects</span>
                 <FiArrowDown className="w-4 h-4" />
               </button>
-
-              <a
-                href="/resume.pdf"
-                download="Madhavan_K_M_Resume.pdf"
-                className="btn-secondary"
-              >
-                <HiDownload className="w-4 h-4 text-[var(--accent)]" />
-                <span>Download Resume</span>
-              </a>
 
               <button
                 onClick={() => scrollTo('contact')}

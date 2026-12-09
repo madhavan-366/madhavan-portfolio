@@ -167,7 +167,7 @@ export const projects = [
     problem: "Businesses struggle to identify their most valuable customer segments and allocate marketing budgets effectively from raw transaction logs.",
     solution: "Automated RFM feature engineering and multi-currency normalization in Python, feeding an ML scoring model surfaced through an interactive Streamlit dashboard.",
     tech: ["Python", "Streamlit", "Machine Learning", "RFM Analysis", "Pandas", "NumPy", "Data Analytics"],
-    liveDemo: "https://customer-ltv-prediction-project-bpqvpimbborsioqfrskaxb.streamlit.app/",
+    liveDemo: "https://customer-ltv-prediction-app.vercel.app/",
     github: "https://github.com/madhavan-366",
     features: [
       "Automated RFM (Recency, Frequency, Monetary) analysis",
