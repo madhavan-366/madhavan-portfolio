@@ -217,6 +217,42 @@ export const projects = [
     github: "https://github.com/madhavan-366",
     previewType: "ltv",
   },
+  {
+    id: 4,
+    index: "04",
+    slug: "disciplinex",
+    title: "DisciplineX – Productivity & Routine Tracker",
+    category: "Full-Stack Productivity & Analytics",
+    tagline:
+      "Full-stack personal productivity, hierarchical activity & routine tracking platform",
+    description:
+      "A full-stack personal productivity and routine tracking platform built with Next.js, TypeScript, and Supabase. Combines hierarchical activity planning, weekday routine generation, habit streaks, and Recharts analytics dashboards.",
+    problem:
+      "Conventional to-do apps often lack structured daily routines, honest manual accountability, and unified visibility across tasks, habits, and long-term consistency.",
+    solution:
+      "Engineered a Next.js App Router and TypeScript application backed by Supabase PostgreSQL with Row-Level Security, idempotent routine generation, and interactive Recharts analytics.",
+    highlights: [
+      "Hierarchical activities & sub-tasks",
+      "Weekly & monthly routine generator",
+      "Recharts analytics & 30-day heatmap",
+      "Habit streaks & daily reflections",
+      "Next.js, TypeScript & Supabase RLS",
+    ],
+    tech: [
+      "Next.js",
+      "TypeScript",
+      "React",
+      "Tailwind CSS",
+      "Supabase",
+      "Recharts",
+      "PostgreSQL",
+    ],
+    architecture:
+      "Next.js App Router (TypeScript) → Supabase Auth & PostgreSQL (RLS) → Routine & Activity Engine → Recharts Analytics",
+    liveDemo: "https://discipline-x-dusky.vercel.app/",
+    github: "https://github.com/madhavan-366/DisciplineX",
+    previewType: "disciplinex",
+  },
 ];
 
 export const experience = [

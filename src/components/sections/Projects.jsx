@@ -9,6 +9,7 @@ import {
   FiShield,
   FiCompass,
   FiTrendingUp,
+  FiCheckSquare,
 } from 'react-icons/fi';
 import { projects } from '../../data';
 import SectionHeader from '../ui/SectionHeader';
@@ -45,6 +46,16 @@ function ProjectVisualPreview({ project, onInspect }) {
         { k: 'Interface', v: 'React Dashboard' },
       ],
       flow: ['Customer Signals', 'Feature Pipeline', 'XGBoost Model', 'LTV Insights'],
+    },
+    disciplinex: {
+      icon: FiCheckSquare,
+      label: 'PRODUCTIVITY & ROUTINE ENGINE',
+      metrics: [
+        { k: 'Framework', v: 'Next.js + TS' },
+        { k: 'Backend', v: 'Supabase RLS' },
+        { k: 'Analytics', v: 'Recharts + Heatmap' },
+      ],
+      flow: ['Weekly Routine', 'Main Activities', 'Sub-Tasks', 'Analytics Report'],
     },
   };
 
